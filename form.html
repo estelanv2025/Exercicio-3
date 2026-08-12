@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar usuário</title>
+</head>
+<body>
+   <h1>Cadastrar Usuários</h1>
+
+    <form action="teste.php">
+        <fieldset>
+            <legend>1.Dados Pessoais</legend>
+
+        <label for="nome">Nome:</label>
+            <input type="nome" name="txtname" id="nome">
+        <label for="email">email:</label>
+            <input type="email" name="textemail" id="email">
+         <label for="senha">Senha:</label>
+            <input type="password" name="txtsenha" id="senha">
+        <label for="senha">Confirmar Senha:</label>
+            <input type="password" name="txtsenha" id=senha">
+
+         <input type="radio" name="idade" id="idade">
+            <label for="number">acima 17</label>
+
+          <br>
+
+        <input type="radio" name="idade" id="idade">
+            <label for="number">abaixo ou igual 17</label>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>2.Perfil</legend>
+       
+         <label for="descricao">Descrição:</label>
+            <input type="Textarea" name="descricao" id="Descricao" rows="4" cols="100">
+
+         <label for="Perfil_de_trabalho" id="Perfil_de_trabalho">Perfil trabalho:</label>
+        <select name="carros" id="Carros">
+            <option value="front-end">Front-end Develover</option>
+            <option value="back-end">Back-end</option>
+            <option value="programador">Programador</option>
+            <option value="Analista">Analista de Dados</option>
+            <option value="Designer">Designer</option>
+        </select>
+
+        <input type="checkbox" name="Programador" id="Programador" value="Programador">
+        <lable for="programador">Programador</lable>
+
+        <br>
+
+        <input type="checkbox" name="Designer" id="Designer" value="Designer">
+        <lable for="Designer">Designer</lable>
+        
+        <br>
+
+        <input type="checkbox" name="Analista" id="Analista" value="Analista">
+        <lable for="Analista">Analista</lable>
+    </fieldset>
+    <button type="submit">Enviar dados</button>
+
+    </form>
+</body>
+</html>
